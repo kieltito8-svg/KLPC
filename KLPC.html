@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Kaligtasang Pang-Las Piñas</title>
+</head>
+
+<body>
+  <header>
+    <img src="KLPCLOGO.png" alt="Kaligtasang Pang-Las Piñas logo" class="header-logo">
+
+    <p>Kaligtasang Pang-Las Piñas</p>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+      <a href="KLPC.html" aria-current="page" data-i18n="navHome">Home</a>
+      <a href="Emergency.html" data-i18n="emergencyServices">Emergency Services</a>
+      <a href="SumbongLPC.html" data-i18n="sumbongLpc">Sumbong LPC</a>
+      <a href="Chatbot.html" data-i18n="chatbot">Chatbot</a>
+      <a class="community-link" href="#community-feed" data-i18n="communityFeed">Community Feed</a>
+      <label class="language-control">
+        <span class="visually-hidden" data-i18n="language">Language</span>
+        <select data-language-switch aria-label="Language" data-i18n-aria-label="language">
+          <option value="en">English</option>
+          <option value="fil">Filipino</option>
+        </select>
+      </label>
+      <a href="Login.html" class="account-link" aria-label="Login" data-i18n-aria-label="login">
+        <img src="account1.png" alt="Account"> 
+      </a>
+      <a
+        href="#sign-out"
+        class="logout-link"
+        data-i18n="logout"
+        data-i18n-aria-label="logout"
+        aria-label="Log out"
+        hidden
+      >Log out</a>
+    </nav>
+    <button class="site-nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" data-i18n-aria-label="openNavigation">
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main class="home-main">
+    <div class="home-layout">
+    <section class="options">
+      <details class="option">
+        <summary>
+          <img src="Emergency.png" alt="Emergency" class="option-icon">
+          <span data-i18n="emergency">Emergency</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </summary>
+
+        <div class="option-description">
+          <p data-i18n="emergencyDescription">
+            Get immediate help during accidents, fires, medical emergencies,
+            or other urgent situations in Las Piñas.
+          </p>
+          <a href="Emergency.html" class="option-button" data-i18n="getHelp">Get Help</a>
+        </div>
+      </details>
+
+      <details class="option">
+        <summary>
+          <img src="pet-logo.png" alt="" class="option-icon">
+          <span data-i18n="veterinarian">Veterinarian</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </summary>
+
+        <div class="option-description">
+          <p data-i18n="veterinarianDescription">
+            Find nearby veterinary clinics, report injured or stray animals,
+            and request assistance for pet concerns.
+          </p>
+          <a href="Emergency.html" class="option-button" data-i18n="findVeterinarian">Find a Veterinarian</a>
+        </div>
+      </details>
+
+      <details class="option">
+        <summary>
+          <img src="report.png" alt="Report" class="option-icon">
+          <span data-i18n="sumbongLpc">Sumbong LPC</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </summary>
+
+        <div class="option-description">
+          <p data-i18n="reportDescription">
+            Report community concerns, road hazards, garbage issues,
+            damaged public facilities, and other local problems.
+          </p>
+          <a href="SumbongLPC.html" class="option-button" data-i18n="submitReport">Submit a Report</a>
+        </div>
+      </details>
+
+      <details class="option">
+        <summary>
+          <img src="chatbot.png" alt="Chatbot" class="option-icon">
+          <span data-i18n="chatbot">Chatbot</span>
+          <span class="chevron" aria-hidden="true"></span>
+        </summary>
+
+        <div class="option-description">
+          <p data-i18n="chatbotDescription">
+            Have a Inquiry?  Click this to ask a question!
+          </p>
+          <a href="Chatbot.html" class="option-button" data-i18n="askQuestion">Ask a Question</a>
+        </div>
+      </details>
+    </section>
+
+    <aside class="social-feed" id="community-feed" aria-label="Community posts">
+      <form class="social-composer">
+        <h2 data-i18n="communityFeed">Community Feed</h2>
+        <textarea name="post" data-i18n-placeholder="sharePost" placeholder="Share an event or community concern"></textarea>
+        <div class="composer-actions">
+          <select name="category" aria-label="Post category" data-i18n-aria-label="postCategory">
+            <option value="Concern" data-i18n="categoryConcern">Concern</option>
+            <option value="Event" data-i18n="categoryEvent">Event</option>
+            <option value="Update" data-i18n="categoryUpdate">Update</option>
+          </select>
+          <button type="submit" data-i18n="post">Post</button>
+        </div>
+        <label class="attachment-picker">
+          <span aria-hidden="true">＋</span>
+          <span data-i18n="attachMedia">Attach photo or video</span>
+          <input type="file" name="attachment" accept="image/jpeg,image/png,image/gif,image/webp,video/mp4,video/webm,video/quicktime" data-i18n-aria-label="attachMedia">
+        </label>
+        <div class="attachment-preview" hidden></div>
+        <p class="feed-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="feed-posts">
+        <p class="feed-empty" data-i18n="loadingPosts">Loading community posts…</p>
+      </div>
+    </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>© Kaligtasang Pang-Las Piñas</p>
+  </footer>
+  <script src="i18n.js"></script>
+  <script src="navigation.js"></script>
+  <script src="api-client.js"></script>
+  <script src="auth.js"></script>
+  <script src="social-feed.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Kaligtasang Pang-Las Piñas</title>
+  </head>
+  <body>
+    <header>
+    <img src="KLPCLOGO.png" alt="Kaligtasang Pang-Las Piñas logo" class="header-logo">
+
+    <p>Kaligtasang Pang-Las Piñas</p>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+      <a href="KLPC.html" data-i18n="navHome">Home</a>
+      <a href="Emergency.html" data-i18n="emergencyServices">Emergency Services</a>
+      <a href="SumbongLPC.html" data-i18n="sumbongLpc">Sumbong LPC</a>
+      <a href="Chatbot.html" data-i18n="chatbot">Chatbot</a>
+      <a class="community-link" href="KLPC.html#community-feed" data-i18n="communityFeed">Community Feed</a>
+      <label class="language-control">
+        <span class="visually-hidden" data-i18n="language">Language</span>
+        <select data-language-switch aria-label="Language" data-i18n-aria-label="language">
+          <option value="en">English</option>
+          <option value="fil">Filipino</option>
+        </select>
+      </label>
+      <a href="Login.html" class="account-link" aria-label="Login" data-i18n-aria-label="login">
+        <img src="account1.png" alt="Account">
+      </a>
+    </nav>
+    <button class="site-nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" data-i18n-aria-label="openNavigation">
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+    <main>
+      <form class="login-form" action="#" method="post">
+  <div class="form-header">
+    <img src="KLPCLOGO.png" alt="" class="form-logo">
+    <h1 data-i18n="welcome">Welcome!</h1>
+    <p data-i18n="createAccountSubtitle">Create your account</p>
+  </div>
+ 
+  <div class="input-group">
+    <label for="username" data-i18n="username">Enter username:</label>
+    <input
+      type="text"
+      id="username"
+      name="username"
+      autocomplete="username"
+      data-i18n-placeholder="usernamePlaceholder"
+      placeholder="Enter your username"
+      required
+    >
+  </div>
+  
+  <div class="input-group">
+    <label for="email" data-i18n="emailAddress">Email address</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      autocomplete="email"
+      data-i18n-placeholder="enterEmail"
+      placeholder="Enter your email address"
+      required
+    >
+  </div>
+
+  <div class="input-group">
+    <label for="password" data-i18n="createPassword">Create password</label>
+    <input
+      type="password"
+      id="password"
+      name="password"
+      autocomplete="new-password"
+      data-i18n-placeholder="passwordRequirements"
+      placeholder="At least 8 characters"
+      minlength="8"
+      required
+    >
+  </div>
+  <div class="input-group">
+    <label for="confirm-password" data-i18n="confirmPassword">Confirm password</label>
+    <input
+      type="password"
+      id="confirm-password"
+      name="confirm-password"
+      autocomplete="new-password"
+      data-i18n-placeholder="confirmPassword"
+      placeholder="Confirm your password"
+      required
+    >
+  </div>
+
+  <button type="submit" class="create-btn">
+    <span data-i18n="createAccount">Create account</span>
+  </button>
+  <p class="auth-message" role="status" aria-live="polite"></p>
+  <p class="signup-text"><span data-i18n="haveAccount">Already have an account?</span> <a href="Login.html" data-i18n="signIn">Sign in</a></p>
+  <p class="auth-note" data-i18n="cloudAccountsNote">Account data is stored on this server; passwords are hashed.</p>
+
+</form>
+    </main>
+    
+    <footer>
+        <p>© Kaligtasang Pang-Las Piñas</p>
+    </footer>
+    <script src="i18n.js"></script>
+    <script src="navigation.js"></script>
+    <script src="api-client.js"></script>
+    <script src="auth.js"></script>
+  </body>
+</html>

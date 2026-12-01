@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Kaligtasang Pang-Las Piñas</title>
+</head>
+
+<body>
+ 
+ <header>
+    <img src="KLPCLOGO.png" alt="Kaligtasang Pang-Las Piñas logo" class="header-logo">
+
+    <p>Kaligtasang Pang-Las Piñas</p>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+      <a href="KLPC.html" data-i18n="navHome">Home</a>
+      <a href="Emergency.html" aria-current="page" data-i18n="emergencyServices">Emergency Services</a>
+      <a href="SumbongLPC.html" data-i18n="sumbongLpc">Sumbong LPC</a>
+      <a href="Chatbot.html" data-i18n="chatbot">Chatbot</a>
+      <a class="community-link" href="#community-feed" data-i18n="communityFeed">Community Feed</a>
+      <label class="language-control">
+        <span class="visually-hidden" data-i18n="language">Language</span>
+        <select data-language-switch aria-label="Language" data-i18n-aria-label="language">
+          <option value="en">English</option>
+          <option value="fil">Filipino</option>
+        </select>
+      </label>
+      <a href="Login.html" class="account-link" aria-label="Login" data-i18n-aria-label="login">
+        <img src="account1.png" alt="Account">
+      </a>
+      <a
+        href="#sign-out"
+        class="logout-link"
+        data-i18n="logout"
+        data-i18n-aria-label="logout"
+        aria-label="Log out"
+        hidden
+      >Log out</a>
+    </nav>
+    <button class="site-nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" data-i18n-aria-label="openNavigation">
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  
+  <section class="emergency-section">
+  <div class="section-header">
+    <h2 data-i18n="emergencyServices">Emergency Services</h2>
+    <p data-i18n="tapService">Tap a service to view contacts and locations</p>
+  </div>
+
+  <div class="emergency-layout">
+  <div class="emergency-cards">
+    <details class="emergency-card">
+      <summary>
+        <div class="card-icon">
+          <img src="police.png" alt="policedept">
+        </div>
+
+        <div class="card-content">
+          <h3 data-i18n="police">Police</h3>
+          <p data-i18n="policeDescription">Report crimes, disturbances, and public safety concerns.</p>
+        </div>
+
+        <span class="card-arrow" aria-hidden="true"></span>
+      </summary>
+
+      <div class="card-details">
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="emergencyHotline">Emergency Hotline</span>
+          <a href="tel:911">911</a>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="stationContact">Station Contact</span>
+          <a href="tel:+63288881234">(02) 8808-7395</a>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="station">Station</span>
+          <p>Las Piñas City Police Station</p>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="location">Location</span>
+          <p>123 Real Street, Barangay Poblacion, Las Piñas City</p>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Las+Pinas+City+Police+Station"
+          target="_blank"
+          rel="noopener"
+          class="location-button"
+        >
+          <span data-i18n="viewLocation">View Location</span>
+        </a>
+      </div>
+    </details>
+
+    <details class="emergency-card">
+      <summary>
+        <div class="card-icon">
+          <img src="firetruck.png" alt="firedept">
+        </div>
+
+        <div class="card-content">
+          <h3 data-i18n="fireDepartment">Fire Department</h3>
+          <p data-i18n="fireDescription">Request help for fires, rescues, and fire-related emergencies.</p>
+        </div>
+
+        <span class="card-arrow" aria-hidden="true"></span>
+      </summary>
+
+      <div class="card-details">
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="emergencyHotline">Emergency Hotline</span>
+          <a href="tel:911">911</a>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="stationContact">Station Contact</span>
+          <a href="tel:+63288885678">8874-6177</a>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="station">Station</span>
+          <p>Las Piñas City Fire Station</p>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="location">Location</span>
+          <p>456 Alabang-Zapote Road, Las Piñas City</p>
+        </div>
+
+        <a
+          href="https://maps.app.goo.gl/RMzKyYcmw8Ux9ffF6"
+          target="_blank"
+          rel="noopener"
+          class="location-button"
+        >
+          <span data-i18n="viewLocation">View Location</span>
+        </a>
+      </div>
+    </details>
+
+    <details class="emergency-card">
+      <summary>
+        <div class="card-icon">
+          <img src="ambulance.png" alt="ambulancedept">
+        </div>
+
+        <div class="card-content">
+          <h3 data-i18n="ambulance">Ambulance</h3>
+          <p data-i18n="ambulanceDescription">Get urgent medical assistance and emergency transport.</p>
+        </div>
+
+        <span class="card-arrow" aria-hidden="true"></span>
+      </summary>
+
+      <div class="card-details">
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="emergencyHotline">Emergency Hotline</span>
+          <a href="tel:911">911</a>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="medicalAssistance">Medical Assistance</span>
+          <a href="tel:+63288889012">(02) 8874-0556</a>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="station">Station</span>
+          <p>Las Piñas City Emergency Medical Services</p>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="location">Location</span>
+          <p>City Health Office, Las Piñas City</p>
+        </div>
+
+        
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Barangay+Hall+Las+Pinas+City"
+          target="_blank"
+          rel="noopener"
+          class="location-button"
+        >
+          <span data-i18n="viewLocation">View Location</span>
+        </a>
+      </div>
+    </details>
+  </div>
+
+    <div class="emergency-cards">
+    <details class="emergency-card">
+      <summary>
+        <div class="card-icon">
+          <img src="pet-logo.png" alt="policedept">
+        </div>
+
+        <div class="card-content">
+          <h3 data-i18n="veterinarian">Veterinarian</h3>
+          <p data-i18n="veterinarianDescription">Provide medical care and treatment for animals.</p>
+        </div>
+
+        <span class="card-arrow" aria-hidden="true"></span>
+      </summary>
+
+      <div class="card-details">
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="emergencyHotline">Emergency Hotline</span>
+          <a href="tel:911">911</a>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="stationContact">Station Contact</span>
+          <a href="tel:+63288881234">0954-220-4725</a>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="station">Area</span>
+          <p>Talon Uno</p>
+        </div>
+
+        <div class="detail-item">
+          <span class="detail-label" data-i18n="location">Location</span>
+          <p>655 Alabang Zapote Rd, Talon Uno, Las Piñas City</p>
+        </div>
+
+        <a
+          href="https://maps.app.goo.gl/ihfAnWTyUX55GJU89"
+          target="_blank"
+          rel="noopener"
+          class="location-button"
+        >
+          <span data-i18n="viewLocation">View Location</span>
+        </a>
+      </div>
+    </details>
+  </div>
+
+  <aside class="social-feed" id="community-feed" aria-label="Community posts">
+    <form class="social-composer">
+      <h2 data-i18n="communityFeed">Community Feed</h2>
+      <textarea name="post" data-i18n-placeholder="sharePost" placeholder="Share an event or community concern"></textarea>
+      <div class="composer-actions">
+        <select name="category" aria-label="Post category" data-i18n-aria-label="postCategory">
+          <option value="Concern" data-i18n="categoryConcern">Concern</option>
+          <option value="Event" data-i18n="categoryEvent">Event</option>
+          <option value="Update" data-i18n="categoryUpdate">Update</option>
+        </select>
+        <button type="submit" data-i18n="post">Post</button>
+      </div>
+      <label class="attachment-picker">
+        <span aria-hidden="true">＋</span>
+        <span data-i18n="attachMedia">Attach photo or video</span>
+        <input type="file" name="attachment" accept="image/jpeg,image/png,image/gif,image/webp,video/mp4,video/webm,video/quicktime" data-i18n-aria-label="attachMedia">
+      </label>
+      <div class="attachment-preview" hidden></div>
+      <p class="feed-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="feed-posts">
+      <p class="feed-empty" data-i18n="loadingPosts">Loading community posts…</p>
+    </div>
+  </aside>
+  </div>
+</section>
+          
+  <footer>
+    <p>© Kaligtasang Pang-Las Piñas</p>
+  </footer>
+  <script src="i18n.js"></script>
+  <script src="navigation.js"></script>
+  <script src="api-client.js"></script>
+  <script src="auth.js"></script>
+  <script src="social-feed.js"></script>
+</body>
+</html>

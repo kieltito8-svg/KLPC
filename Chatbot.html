@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Kaligtasang Pang-Las Piñas</title>
+</head>
+
+<body class="chatbot-page">
+ 
+ <header>
+    <img src="KLPCLOGO.png" alt="Kaligtasang Pang-Las Piñas logo" class="header-logo">
+
+    <p>Kaligtasang Pang-Las Piñas</p>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+      <a href="KLPC.html" data-i18n="navHome">Home</a>
+      <a href="Emergency.html" data-i18n="emergencyServices">Emergency Services</a>
+      <a href="SumbongLPC.html" data-i18n="sumbongLpc">Sumbong LPC</a>
+      <a href="Chatbot.html" aria-current="page" data-i18n="chatbot">Chatbot</a>
+      <a class="community-link" href="KLPC.html#community-feed" data-i18n="communityFeed">Community Feed</a>
+      <label class="language-control">
+        <span class="visually-hidden" data-i18n="language">Language</span>
+        <select data-language-switch aria-label="Language" data-i18n-aria-label="language">
+          <option value="en">English</option>
+          <option value="fil">Filipino</option>
+        </select>
+      </label>
+      <a href="Login.html" class="account-link" aria-label="Login" data-i18n-aria-label="login">
+        <img src="account1.png" alt="Account">
+      </a>
+      <a
+        href="#sign-out"
+        class="logout-link"
+        data-i18n="logout"
+        data-i18n-aria-label="logout"
+        aria-label="Log out"
+        hidden
+      >Log out</a>
+    </nav>
+    <button class="site-nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" data-i18n-aria-label="openNavigation">
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+  
+<main class="chatbot-page-main">
+<section class="chatbot chatbot-page-panel open" id="chatbot" aria-label="Inquiry chatbot">
+  <header class="chatbot-header">
+    <div class="chatbot-title">
+      <span class="chatbot-avatar">🤖</span>
+      <div>
+        <h2 data-i18n="chatbot">KLP Chatbot</h2>
+        <p data-i18n="askEmergency">Ask about emergency services</p>
+      </div>
+    </div>
+
+  </header>
+
+  <div class="chatbot-messages" id="chatbotMessages"></div>
+
+  <div class="chatbot-quick-replies">
+    <button class="quick-reply" data-question="emergency" data-i18n="emergencyContacts">Emergency Contacts</button>
+    <button class="quick-reply" data-question="location" data-i18n="stationLocation">Station Location</button>
+    <button class="quick-reply" data-question="services" data-i18n="services">Services</button>
+    <button class="quick-reply" data-question="login" data-i18n="loginHelp">Login Help</button>
+  </div>
+
+  <form class="chatbot-form" id="chatbotForm">
+    <input
+      type="text"
+      id="chatbotInput"
+      placeholder="Type your inquiry..."
+      data-i18n-placeholder="typeInquiry"
+      autocomplete="off"
+      aria-label="Type your inquiry"
+      data-i18n-aria-label="typeInquiry"
+    >
+
+    <button type="submit" aria-label="Send message" data-i18n-aria-label="sendMessage">➤</button>
+  </form>
+</section>
+</main>
+
+<script src="i18n.js"></script>
+<script src="navigation.js"></script>
+<script src="api-client.js"></script>
+<script src="chatbot.js"></script>
+<script src="auth.js"></script>
+
+  <footer>
+    <p>© Kaligtasang Pang-Las Piñas</p>
+  </footer>
+</body>
+</html>

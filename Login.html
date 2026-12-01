@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Kaligtasang Pang-Las Piñas</title>
+  </head>
+  <body>
+    <header>
+    <img src="KLPCLOGO.png" alt="Kaligtasang Pang-Las Piñas logo" class="header-logo">
+
+    <p>Kaligtasang Pang-Las Piñas</p>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-aria-label="mainNavigation">
+      <a href="KLPC.html" data-i18n="navHome">Home</a>
+      <a href="Emergency.html" data-i18n="emergencyServices">Emergency Services</a>
+      <a href="SumbongLPC.html" data-i18n="sumbongLpc">Sumbong LPC</a>
+      <a href="Chatbot.html" data-i18n="chatbot">Chatbot</a>
+      <a class="community-link" href="KLPC.html#community-feed" data-i18n="communityFeed">Community Feed</a>
+      <label class="language-control">
+        <span class="visually-hidden" data-i18n="language">Language</span>
+        <select data-language-switch aria-label="Language" data-i18n-aria-label="language">
+          <option value="en">English</option>
+          <option value="fil">Filipino</option>
+        </select>
+      </label>
+      <a href="Login.html" class="account-link" aria-label="Login" data-i18n-aria-label="login">
+        <img src="account1.png" alt="Account">
+      </a>
+    </nav>
+    <button class="site-nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" data-i18n-aria-label="openNavigation">
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+    <main>
+      <form class="login-form" action="#" method="post">
+  <div class="form-header">
+    <img src="KLPCLOGO.png" alt="" class="form-logo">
+    <h1 data-i18n="welcomeBack">Welcome back</h1>
+    <p data-i18n="signInSubtitle">Sign in to your account</p>
+  </div>
+
+  <div class="input-group">
+    <label for="email" data-i18n="emailAddress">Email address</label>
+    <input
+      type="email"
+      id="email"
+      name="email"
+      autocomplete="email"
+      data-i18n-placeholder="enterEmail"
+      placeholder="Enter your email address"
+      required
+    >
+  </div>
+
+  <div class="input-group">
+    <label for="password" data-i18n="password">Password</label>
+    <input
+      type="password"
+      id="password"
+      name="password"
+      autocomplete="current-password"
+      data-i18n-placeholder="enterPassword"
+      placeholder="Enter your password"
+      required
+    >
+  </div>
+
+  <div class="form-row">
+    <a href="ForgotPassword.html" class="forgot-password" data-i18n="forgotPassword">Forgot password?</a>
+  </div>
+
+  <button type="submit" class="login-btn">
+    <span data-i18n="signIn">Sign In</span>
+  </button>
+  <p class="auth-message" role="status" aria-live="polite"></p>
+
+  <p class="signup-text">
+    <span data-i18n="noAccount">Don’t have an account?</span>
+    <a href="Signup.html" data-i18n="createOne">Create one</a>
+  </p>
+</form>
+    </main>
+    <footer>
+        <p>© Kaligtasang Pang-Las Piñas</p>
+    </footer>
+    <script src="i18n.js"></script>
+    <script src="navigation.js"></script>
+    <script src="api-client.js"></script>
+    <script src="auth.js"></script>
+  </body>
+</html>
